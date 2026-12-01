@@ -17,7 +17,7 @@ jobs:
       fail-fast: false
       matrix:
         node-version: ["20", "22", "24"]
-    uses: ybiquitous/.github/.github/workflows/nodejs-test-reusable.yml@3a3a3f01f06fd4c0f834f5df53dc3b38c493d007 # v3.3.1
+    uses: ybiquitous/.github/.github/workflows/nodejs-test-reusable.yml@8deb6d48bcd0a05cf5cd0d5c1ca4711ac32a4c0a # v3.4.0
     with:
       node-version: ${{ matrix.node-version }}
       node-version-coverage: "24"
@@ -38,6 +38,6 @@ jobs:
       - uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
 
   lint:
-    uses: ybiquitous/.github/.github/workflows/nodejs-lint-reusable.yml@3a3a3f01f06fd4c0f834f5df53dc3b38c493d007 # v3.3.1
+    uses: ybiquitous/.github/.github/workflows/nodejs-lint-reusable.yml@8deb6d48bcd0a05cf5cd0d5c1ca4711ac32a4c0a # v3.4.0
     permissions:
       contents: read
